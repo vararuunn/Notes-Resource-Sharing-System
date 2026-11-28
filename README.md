@@ -1,85 +1,292 @@
-Notes and Resources Sharing System
+\# Notes and Resource Sharing System
 
-About the Project
 
-This is a C++ console-based project that puts all your study resources at a one place. Title, subject, description, type, path, and likes are all features of each resource.
 
-This project is build gradually. In the current stage we have introduced four important modules: Resource, User and Student, Resource Manager and main().
+A C++ console-based project that helps students manage, organize, and access study materials in one place. It uses Object-Oriented Programming, Data Structures, Algorithms, and File Handling.
 
-Features Implemented So Far
 
-- Add at least one study resource, such as a book or a website.
-- Display all available resources.
-- Search resources.
-- Like a resource.
-- View subject-wise resource statistics.
-- On your local PC, open a resource file.
-- Export resource information to a text file.
-- Restore resource information saved in the previous session at program startup.
 
-Project Modules
+\## About the Project
 
-# 1. Resource Module
 
-This class store information about a study resource. It keeps resource id, title, subject, description, type, file path and number of likes. It can shows information of the resource, return the information and increment the number of likes.
 
-# 2. User and Student Module
+The Notes and Resource Sharing System allows students to store study resources such as notes, books, PDFs, websites, and other learning materials. Users can manage resources, search for specific materials, track likes, and test their knowledge through quizzes.
 
-The User class stores the user's name, and has a virtual displayProfile() function. The Student class is derived from User and re-implements that function to display a student-specific welcome message.
 
-These classes show inheritance and overriding of functions. They are defined in the current code but haven't been added to the main menu.
 
-# 3. Resource Manager Module
+The project has been developed using C++ and includes different modules for resource management, quizzes, and graph traversal.
 
-Resource Manager class is responsible for managing the list of resources, it is made up of methods to: add a resource; display resources; search; show subject statistics; like; open resource; save and load data.
 
-It use an array of the dynamic type to hold all resources. And when the array is full, it enlarges itself.
 
-# 4. Main Module
+\## Features
 
-A function main() will dispay the welcome message and menu, construct the resource manager, load the saved data, get choice from the user, invoking the corresponding function, and finally saving the resource info when asked for.
 
-Tools and Techniques Utilized
 
-- Language: C++
-- Header files: iostream, fstream, iomanip, map, string, and cstdlib
-- OOP concepts: Classes and objects, encapsulation, constructors, inheritance, virtual functions, and overriding
-- Concepts included in DSA: Dynamic arrays, Dynamic Memory Allocation, Linear search & Maps
-- File handling: Reading and writing resources' info file: resources.txt
+\### Resource Management
 
-How to Compile and Run
+\- Add new study resources.
 
-Required: a C++ compiler like g++.
+\- Display all available resources.
 
-If the project is composed of individual source files, open a terminal at the project folder and type:
+\- Search resources by title (case-insensitive).
 
-``bash
+\- Edit existing resource details.
 
-G++ main.cpp User.cpp Resource.cpp Resource Manager.cpp -std=c++17 -o notes_app.exe
+\- Delete resources.
 
-`
+\- Like resources.
 
-Execute in Windows Power Shell:
+\- Open resource files or links.
 
-`powershell
+\- View subject-wise resource statistics.
 
-.\notes_app.exe
 
-``
 
-Use this: n.n.lang: Replace n.n with the actual value. If you are putting everything in a single combined.cpp file, compile the file's real filename.
+\### Search and Organization
 
-Present shortcomings and future enhancements
+\- Filter resources by subject.
 
-At this point, the program records the location of a local file and tries to open that file on your demand. You are not uploading the file. You are recording the filepath.
+\- Filter resources by resource type.
 
-Suggest future development such as shared PDF uploads, recently used resources, bookmarks, enhancement of file validation and a server based system for students to share resources from different computers.
+\- Sort resources according to likes.
 
-Team Responsibilities
+\- Manage resources using a dynamically allocated array.
 
-- Shorya Barthwal: Resource module
-- Rishav Negi: User and Student module
-- Varun Kumar: Resource Manager module
-- Sarthak Silswal: Main program and menu
 
-This is the current implementation of the README file. Other features can be added to it as the project progresses.
+
+\### Quiz System
+
+\- Add quiz questions.
+
+\- Display available questions.
+
+\- Attempt quizzes.
+
+\- Calculate and display quiz scores.
+
+\- Save quiz questions for future sessions.
+
+
+
+\### Graph Algorithms
+
+\- Represent resources using a graph.
+
+\- Connect resources belonging to the same subject.
+
+\- Perform Breadth First Search (BFS).
+
+\- Perform Depth First Search (DFS).
+
+\- Use a queue for BFS and a stack for DFS.
+
+
+
+\### File Handling
+
+\- Save resource information in `resources.txt`.
+
+\- Load previously saved resources when the program starts.
+
+\- Store quiz questions in `questions.txt`.
+
+\- Maintain data between program executions.
+
+
+
+\## Project Modules
+
+
+
+| File | Description |
+
+|---|---|
+
+| `main.cpp` | Main function and menu-driven interface |
+
+| `Resource.cpp` | Stores and manages individual resource details |
+
+| `User.cpp` | User and Student classes |
+
+| `ResourceManager.cpp` | Main resource management operations |
+
+| `ResourceFeatures.cpp` | Additional resource operations such as filtering and sorting |
+
+| `Quiz.cpp` | Quiz management and scoring |
+
+| `ResourceGraph.cpp` | Graph creation and BFS/DFS traversal |
+
+
+
+\## Concepts Used
+
+
+
+\*\*Object-Oriented Programming\*\*
+
+\- Classes and Objects
+
+\- Encapsulation
+
+\- Inheritance
+
+\- Polymorphism
+
+\- Constructors and Member Functions
+
+
+
+\*\*Data Structures and Algorithms\*\*
+
+\- Dynamic Arrays
+
+\- Linear Search
+
+\- Bubble Sort
+
+\- Graphs
+
+\- Adjacency Lists
+
+\- Breadth First Search (BFS)
+
+\- Depth First Search (DFS)
+
+\- Queue and Stack
+
+
+
+\*\*File Handling\*\*
+
+\- Reading from files
+
+\- Writing to files
+
+\- Saving and loading data
+
+
+
+\## Technologies Used
+
+
+
+\- Programming Language: C++
+
+\- Compiler: GCC / MinGW
+
+\- IDE: Visual Studio Code
+
+\- Version Control: Git and GitHub
+
+
+
+\## How to Run the Project
+
+
+
+\### Requirements
+
+\- C++ compiler (GCC or MinGW)
+
+\- Visual Studio Code or any C++ editor
+
+
+
+\### Step 1: Clone the Repository
+
+
+
+```bash
+
+git clone https://github.com/vararuunn/Notes-Resource-Sharing-System.git
+
+```
+
+
+
+\### Step 2: Open the Project Folder
+
+
+
+```bash
+
+cd Notes-Resource-Sharing-System
+
+```
+
+
+
+\### Step 3: Compile the Project
+
+
+
+```bash
+
+g++ main.cpp -o main
+
+```
+
+
+
+\### Step 4: Run the Project
+
+
+
+On Windows PowerShell:
+
+
+
+```powershell
+
+.\\main
+
+```
+
+
+
+\*\*Note:\*\* The project includes its implementation files through `main.cpp`, so compile `main.cpp` only. Resource files such as `resources.txt` and `questions.txt` are created or used by the program for data storage.
+
+
+
+\## Team Members
+
+
+
+\- \*\*Varun Kumar\*\* – Resource Manager Module
+
+\- \*\*Rishav Negi\*\* – User and Student Module
+
+\- \*\*Shorya Barthwal\*\* – Resource Module
+
+\- \*\*Sarthak Silswal\*\* – Main Program and Menu
+
+
+
+\## Future Improvements
+
+
+
+\- Bookmark and favourite resources.
+
+\- Student login and authentication.
+
+\- Smart resource recommendations.
+
+\- Online resource sharing between students.
+
+\- Improved user interface.
+
+
+
+\---
+
+
+
+\*\*Project:\*\* Notes and Resource Sharing System  
+
+\*\*Language:\*\* C++  
+
+\*\*Type:\*\* Console-Based Application  
+
+\*\*Developed as a team project.\*\*
+
